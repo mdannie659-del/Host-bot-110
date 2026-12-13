@@ -1,0 +1,6 @@
+python-telegram-bot==21.6
+pyTelegramBotAPI
+aiogram
+requests
+aiohttp
+Flask
